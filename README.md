@@ -81,4 +81,6 @@ Choose: 2
 4. Delete task
 5. Quit
 Choose: ▌
-Ready ```
+Ready
+
+```
